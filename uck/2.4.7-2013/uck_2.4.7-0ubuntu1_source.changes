@@ -1,0 +1,39 @@
+Format: 1.8
+Date: Tue, 19 Nov 2013 17:11:00 +1100
+Source: uck
+Binary: uck
+Architecture: source
+Version: 2.4.7-0ubuntu1
+Distribution: trusty
+Urgency: low
+Maintainer: Alessio Treglia <quadrispro@ubuntu.com>
+Changed-By: Jackson Doak <noskcaj@ubuntu.com>
+Description: 
+ uck        - Tool to customize official Ubuntu Live CDs
+Launchpad-Bugs-Fixed: 1217482
+Changes: 
+ uck (2.4.7-0ubuntu1) trusty; urgency=low
+ .
+   [ Jackson Doak ]
+   * Update debian/copyright to dep5 format
+   * debian/control:
+     - Bump standards-version to 3.9.5
+     - Bump debhelper to 9
+   * debian/rules: rm .png file from usr/bin
+   * Fix typos in debian/changelog
+ .
+   [ Fabrizio Balliano ]
+   * New upstream release
+   * Add libfribidi-bin as a dependency. lp: #1217482
+Checksums-Sha1: 
+ 5da1b739610e6c99aebf922da4bb975062f066bd 1050 uck_2.4.7-0ubuntu1.dsc
+ ca83424ec4ac6dcdb73f3ebaae1c92d33413313e 655013 uck_2.4.7.orig.tar.gz
+ 5b15f134a974b25ec43e7c8114bdc3c68403a7a5 15564 uck_2.4.7-0ubuntu1.debian.tar.gz
+Checksums-Sha256: 
+ ac7e7e1279b725996a6bb63b141b1091cc2eeaac9d7cd2e9f526c8bd77f43692 1050 uck_2.4.7-0ubuntu1.dsc
+ acb8e70405dcacb3e45338028721088b7950951b9ceafe4fbdb946a2b1bb9eca 655013 uck_2.4.7.orig.tar.gz
+ 0d714264bda42a2b303eaccd29e4d335189ad45f2afd459596317a8ed43259aa 15564 uck_2.4.7-0ubuntu1.debian.tar.gz
+Files: 
+ fd9c28db56e6880de82ce7f0bdadf2c1 1050 utils optional uck_2.4.7-0ubuntu1.dsc
+ 660825f5a90ecc5db3ce9e1e61c7c4ac 655013 utils optional uck_2.4.7.orig.tar.gz
+ d9050df1c159fbfa1b7ff8aca91fe97f 15564 utils optional uck_2.4.7-0ubuntu1.debian.tar.gz

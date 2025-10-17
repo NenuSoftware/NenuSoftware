@@ -1,0 +1,26 @@
+Format: 1.8
+Date: Fri, 31 Jul 2015 12:04:11 +1200
+Source: uck
+Binary: uck
+Architecture: source
+Version: 2.4.7-0ubuntu2
+Distribution: wily
+Urgency: medium
+Maintainer: Alessio Treglia <quadrispro@ubuntu.com>
+Changed-By: Robert Ancell <robert.ancell@canonical.com>
+Description:
+ uck        - Tool to customize official Ubuntu Live CDs
+Changes:
+ uck (2.4.7-0ubuntu2) wily; urgency=medium
+ .
+   * debian/control:
+     - Replace dependency on dummy mktemp package with coreutils
+Checksums-Sha1:
+ a013ccfa892e5ae9595572ee258075f2f2b9ee47 1038 uck_2.4.7-0ubuntu2.dsc
+ fa11c8c54fa289de77250a0ac42d54f289acdfbf 13432 uck_2.4.7-0ubuntu2.debian.tar.xz
+Checksums-Sha256:
+ b721647c0d8ffd0319e97f297fb017aa5deb3bf17c5dcf0b13f0604ae94b1fc0 1038 uck_2.4.7-0ubuntu2.dsc
+ 61f10c6ebd74effa3e2172a567ea55cd950db49481ed9fc3b723fbd44a79be5a 13432 uck_2.4.7-0ubuntu2.debian.tar.xz
+Files:
+ 7b528daeebbdda272ed9d03dc280496b 1038 utils optional uck_2.4.7-0ubuntu2.dsc
+ 04e75b776f2dfb601d14dc71fe9d30a3 13432 utils optional uck_2.4.7-0ubuntu2.debian.tar.xz
